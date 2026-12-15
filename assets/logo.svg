@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Rounded notebook sheet with ~10% transparent outer margin -->
+  <rect x="14" y="14" width="100" height="100" rx="14" ry="14" fill="#FAFAFA" stroke="#334155" stroke-width="3.5"/>
+  <!-- Left red margin line -->
+  <line x1="34" y1="16" x2="34" y2="112" stroke="#E06C75" stroke-width="2" stroke-opacity="0.75"/>
+  <!-- Horizontal ruled lines -->
+  <line x1="16" y1="38" x2="112" y2="38" stroke="#CBD5E1" stroke-width="1.8"/>
+  <line x1="16" y1="56" x2="112" y2="56" stroke="#CBD5E1" stroke-width="1.8"/>
+  <line x1="16" y1="74" x2="112" y2="74" stroke="#CBD5E1" stroke-width="1.8"/>
+  <line x1="16" y1="92" x2="112" y2="92" stroke="#CBD5E1" stroke-width="1.8"/>
+  <!-- Handwritten ink curve on ruled lines -->
+  <path d="M 40 53 C 44 43, 49 43, 52 53 C 55 59, 60 47, 65 50 C 70 53, 74 48, 80 51" fill="none" stroke="#1E1B18" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 40 71 C 46 65, 53 66, 58 71 C 63 75, 68 66, 73 70" fill="none" stroke="#1E1B18" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Stylized fountain pen nib -->
+  <g transform="translate(88 76) rotate(-35)">
+    <path d="M 0 -22 L 10 -4 L 6 12 L -6 12 L -10 -4 Z" fill="#2563EB" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+    <line x1="0" y1="-22" x2="0" y2="-4" stroke="#F8FAFC" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="0" cy="-3" r="2.2" fill="#F8FAFC"/>
+    <rect x="-7" y="12" width="14" height="8" rx="2" fill="#1E293B"/>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# macOS / IDE
+.DS_Store
+.vscode/
+.idea/
+.venv/
+venv/
+
+# Personal handwriting profiles & extracted glyph datasets (private)
+profiles/*
+!profiles/.gitkeep
+extracted*/
+
+# Large FontDiffuser model checkpoints (>100 MB; download via scripts/download_pretrained.py)
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+vendor/fontdiffuser/ckpt/*
+!vendor/fontdiffuser/ckpt/.gitkeep
+
+# Generated outputs
+out/
+output/
+plugin_demos/
+*.pdf

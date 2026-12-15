@@ -1,0 +1,12 @@
+{
+  "name": "handwriting-mimic",
+  "displayName": "手写笔迹模仿 (Handwriting Mimic)",
+  "description": "结合个人真实多变体矢量字库（弹性微扰防复制感）与 Apple MPS 本地微调的专属 FontDiffuser 扩散模型（仿写任意未见汉字），并在 A4 空白、条纹横线、方格、点阵、康奈尔、稿纸等背景上生成高清手写 PDF。",
+  "version": "2.1.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "用混合模式（真实笔迹库 + 个人微调 AI 补全生僻字）在 A4 条纹横线纸上写一段笔记或解答",
+    "上传我的新手写 PDF 或照片，提取真实字库并微调专属 FontDiffuser 个人笔迹模型",
+    "对比纯微调 AI 模式与混合模式，并同时导出 A4 横线和方格纸版本"
+  ]
+}
