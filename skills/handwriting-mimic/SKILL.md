@@ -19,9 +19,9 @@ This skill packages a dual personal handwriting pipeline in `./scripts/cli.py`:
 - **Route B (`finetuned_ckpt/` + `FontDiffuserEngine`)**: Uses personal `FontDiffuser` weights (`unet.pth` + `style_encoder.pth` fine-tuned locally on Apple MPS from the user's paired Hanzi) to synthesize unseen Chinese characters matching the user's true pen weight and style.
 - **Default (`--mode hybrid`)**: Route A for all known authentic glyphs/math + Route B fine-tuned FontDiffuser for any unseen Chinese characters + `stroke_synth.py` for missing punctuation.
 
-Always execute commands using:
+Always execute commands using `cli.py` (use the installed Antigravity plugin path, or `./scripts/cli.py` relative to this skill directory when used standalone or in Claude Code / Cursor / Codex):
 ```bash
-CLI=~/.gemini/config/plugins/handwriting-mimic/skills/handwriting-mimic/scripts/cli.py
+CLI="${HANDWRITING_MIMIC_CLI:-~/.gemini/config/plugins/handwriting-mimic/skills/handwriting-mimic/scripts/cli.py}"
 ```
 
 ## 1. Inspect Profiles, Extract Glyphs, or Fine-Tune Personal Model
@@ -61,4 +61,4 @@ python3 "$CLI" render \
   --preview-dir <out/previews>
 ```
 
-Always inspect `<out/previews>/<stem>_page_1.png` via `read_file` and link all `.pdf` files with `[filename.pdf](sidecar://doc-viewer/viewer/ui.html?file=<URL_ENCODED_ABSOLUTE_PATH>)`.
+Always inspect `<out/previews>/<stem>_page_1.png` via `read_file`. When running inside Antigravity with Doc Viewer installed, link `.pdf` files with `[filename.pdf](sidecar://doc-viewer/viewer/ui.html?file=<URL_ENCODED_ABSOLUTE_PATH>)`; in standalone CLI or other agents, open or link the output PDF path directly.

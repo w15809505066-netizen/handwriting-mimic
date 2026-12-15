@@ -23,6 +23,17 @@
 
 ---
 
+## 兼容性说明（并非仅限 Antigravity）
+
+虽然本仓库按 Antigravity 插件结构打包了 `plugin.json` 与 `SKILL.md`，但**核心提字、微调与 PDF 渲染引擎均为纯 Python 独立工具，并不绑定 Antigravity**：
+
+- **独立命令行使用（无宿主依赖）**：macOS / Linux / Windows 终端安装 `requirements.txt` 并拉取底模后，直接通过 `python3 skills/handwriting-mimic/scripts/cli.py ...` 或 `python3 scripts/extract_bounded_hanzi.py ...` 即可完成全部提取、训练与渲染，无需任何 AI Agent 宿主。
+- **跨硬件自动加速**：推理与微调引擎自动按 **`CUDA`（NVIDIA GPU）→ `MPS`（Apple Silicon）→ `CPU`** 优先级选择设备。
+- **Antigravity 插件集成**：根目录 [plugin.json](plugin.json) 与 [skills/handwriting-mimic/SKILL.md](skills/handwriting-mimic/SKILL.md) 原生适配 Antigravity 插件加载、推荐提示词及 Doc Viewer 侧边栏预览。
+- **兼容其他 AI 编程工具（Claude Code / Cursor / Codex 等）**：`SKILL.md` 遵循通用 Agent Skills 规范（YAML frontmatter + Markdown 工作流）。只需将本仓库或 `skills/handwriting-mimic/` 复制/软链至对应工具的 skills 目录，并按实际目录调用 `./scripts/cli.py` 即可直接使用。
+
+---
+
 ## 目录结构
 
 ```text
